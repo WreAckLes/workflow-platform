@@ -1,11 +1,12 @@
 # Workflow Platform
 
-A collaborative task and workflow app built to demonstrate full-stack product engineering.
+A career follow-up workspace built to turn opportunity listings into scheduled next actions.
 
 ## Stack
 - React + TypeScript + Vite client
 - FastAPI service
 - PostgreSQL planned for persistent workspaces and tasks
+- Shared opportunity feed from `service-health-dashboard`
 
 ## Run the client
 ```sh
@@ -18,7 +19,7 @@ npm run dev
 python -m venv .venv
 . .venv/bin/activate
 pip install -r requirements.txt
-uvicorn api.main:app --reload
+uvicorn api.main:app --reload --port 8001
 ```
 
-The first milestone is an interactive client prototype and a health-checked API. Persistence, authentication, and team collaboration are planned next.
+The FastAPI health service uses port `8001`. During local development, the client proxies `/api` requests to the opportunity service on port `8000`; run `service-health-dashboard` to show imported listings. Tasks persist in this browser only. The first milestone does not claim cloud persistence, authentication, or multi-user collaboration.
