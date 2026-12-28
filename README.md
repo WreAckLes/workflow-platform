@@ -1,7 +1,7 @@
 ![WORKFLOW PLATFORM](https://capsule-render.vercel.app/api?type=waving&height=190&color=0%3A111827%2C100%3A7c3aed&text=WORKFLOW%20PLATFORM&fontColor=ffffff&fontSize=34&fontAlignY=36&desc=A%20clearer%20way%20to%20organise%20work%20and%20progress&descAlignY=58&descSize=15)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-Portfolio%2520Project-blueviolet?style=for-the-badge" alt="Project" />
+  <img src="https://img.shields.io/badge/Project-Portfolio-Project-blueviolet?style=for-the-badge" alt="Project" />
   <img src="https://img.shields.io/github/last-commit/WreAckLes/workflow-platform?style=for-the-badge&color=0ea5e9" alt="Last commit" />
   <img src="https://img.shields.io/github/actions/workflow/status/WreAckLes/workflow-platform/ci.yml?branch=main&style=for-the-badge&label=CI" alt="CI status" />
 </p>
