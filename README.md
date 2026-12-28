@@ -20,9 +20,18 @@ Tasks are often spread across messages, notes, and disconnected tools. This proj
 - Add tasks to a local in-memory list.
 - Mark tasks complete or incomplete.
 - Search tasks by title or project.
-- Separate FastAPI service exposes a basic `/health` endpoint.
+- Separate FastAPI service exposes a basic /health endpoint.
 
 **Current limitations:** task changes are held in browser memory and disappear on reload. The client is not connected to the API. There is no persistent storage, authentication, shared workspace, task assignment, or notification system. Starter tasks and workspace identity are illustrative.
+
+## Project structure
+
+- src/App.tsx — React task interface and in-memory state.
+- src/styles.css — client presentation.
+- api/main.py — standalone FastAPI health endpoint.
+- package.json and tsconfig.json — frontend scripts and TypeScript configuration.
+- requirements.txt — Python API dependencies.
+- .github/workflows/ci.yml — automated build and Python compilation checks.
 
 ## Delivery roadmap
 
@@ -50,16 +59,24 @@ pip install -r requirements.txt
 uvicorn api.main:app --reload
 ```
 
-Check the API at `http://127.0.0.1:8000/health`.
+Check the API at http://127.0.0.1:8000/health.
 
 ## Build and checks
 
 ```sh
 npm run build
 python -m compileall -q api
-``
+```
 
 GitHub Actions runs the client build and Python compilation checks on pushes and pull requests.
+
+## Contributing
+
+Open an issue describing the user problem or defect before proposing a substantial change. Keep pull requests focused, include relevant tests or manual verification steps, and update this README when the implemented scope or setup changes. Do not introduce persistence, authentication, or collaboration claims until the code and tests support them.
+
+## Licence
+
+No licence file is currently present. All rights remain with the respective rights holders; do not assume permission to reuse or redistribute this project until a licence is added.
 
 ## Project status
 
